@@ -1,0 +1,109 @@
+html 1
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Eksternal</title>
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="Latihan 1.css" />
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Styling untuk heading */
+h1 {
+    color: #333;
+    text-align: center;
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    margin: 0 0 20px 0;
+}
+
+h2 {
+    color: #2196F3;
+    border-bottom: 2px solid #2196F3;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #FF9800;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Class selector */
+.highlight {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.info-box {
+    background-color: #e7f3ff;
+    border: 1px solid #2196F3;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #2196F3;
+    border-bottom: 2px solid #2196F3;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #FF9800;
+}
+
+/* Styling untuk paragraf */
+p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Styling untuk list */
+ul {
+    background-color: white;
+    padding: 15px;
+    border-left: 4px solid #4CAF50;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Selamat Datang di CSS Eksternal</h1>
+    <p>Halaman ini menggunakan CSS eksternal untuk styling.</p>
+
+    <div class="highlight">
+        <h2>Kenapa CSS Eksternal?</h2>
+        <ul>
+            <li>Memisahkan struktur (HTML) dan presentasi (CSS)</li>
+            <li>CSS dapat digunakan di multiple halaman</li>
+            <li>Lebih mudah maintenance</li>
+            <li>File HTML lebih bersih dan readable</li>
+        </ul>
+    </div>
+
+    <div class="info-box">
+        <h3>Cara Menghubungkan CSS</h3>
+        <p>Gunakan tag &lt;link&gt; di dalam &lt;head&gt;</p>
+        <p>Format: &lt;link rel="stylesheet" href="nama-file.css"&gt;</p>
+    </div>
+    
+</body>
+</html>

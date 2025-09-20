@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agistha Boutique - Koleksi Gaun Terbaru</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(45deg, #f8f1f1, #fff5f8, #ffeef8, #fff0f5);
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+            background-image: 
+                /* Cute hearts pattern */
+                radial-gradient(circle at 10% 20%, rgba(255, 20, 147, 0.15) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 105, 180, 0.12) 0%, transparent 25%),
+                radial-gradient(circle at 40% 40%, rgba(255, 182, 193, 0.1) 0%, transparent 30%),
+                /* Cute polka dots */
+                radial-gradient(circle at 25% 65%, rgba(220, 20, 60, 0.08) 0%, transparent 15%),
+                radial-gradient(circle at 75% 25%, rgba(255, 20, 147, 0.06) 0%, transparent 18%),
+                radial-gradient(circle at 60% 80%, rgba(255, 192, 203, 0.1) 0%, transparent 12%),
+                /* Cute flowers */
+                radial-gradient(ellipse at 15% 55%, rgba(255, 105, 180, 0.08) 0%, transparent 25%),
+                radial-gradient(ellipse at 85% 45%, rgba(255, 182, 193, 0.09) 0%, transparent 22%),
+                /* Small decorative elements */
+                radial-gradient(circle at 35% 15%, rgba(255, 20, 147, 0.05) 0%, transparent 10%),
+                radial-gradient(circle at 65% 85%, rgba(220, 20, 60, 0.07) 0%, transparent 8%),
+                radial-gradient(circle at 20% 75%, rgba(255, 192, 203, 0.06) 0%, transparent 12%),
+                radial-gradient(circle at 80% 15%, rgba(255, 182, 193, 0.08) 0%, transparent 14%);
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Animated gradient background */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Floating cute elements */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                /* Cute floating hearts */
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="20" height="20"><text y="0.9em" font-size="16" fill="%23ff69b4" opacity="0.3">💖</text></svg>'),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="15" height="15"><text y="0.9em" font-size="12" fill="%23ff1493" opacity="0.2">💕</text></svg>'),
+                /* Cute flowers */
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="18" height="18"><text y="0.9em" font-size="14" fill="%23ffb6c1" opacity="0.25">🌸</text></svg>'),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="22" height="22"><text y="0.9em" font-size="18" fill="%23ffc0cb" opacity="0.2">🌺</text></svg>'),
+                /* Cute sparkles */
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="12" height="12"><text y="0.9em" font-size="10" fill="%23dc143c" opacity="0.3">✨</text></svg>'),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="16" height="16"><text y="0.9em" font-size="13" fill="%23ff69b4" opacity="0.25">⭐</text></svg>');
+            background-position: 
+                10px 20px, 80px 60px, 150px 30px, 220px 90px, 50px 120px, 180px 10px;
+            background-repeat: repeat;
+            background-size: 
+                200px 200px, 150px 150px, 180px 180px, 250px 250px, 120px 120px, 160px 160px;
+            animation: floatElements 25s linear infinite;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        @keyframes floatElements {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+            100% { transform: translateY(0px) rotate(360deg); }
+        }
+
+        /* Additional cute decorative elements */
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                /* More cute elements positioned differently */
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="14" height="14"><text y="0.9em" font-size="11" fill="%23ff69b4" opacity="0.2">🎀</text></svg>'),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="17" height="17"><text y="0.9em" font-size="14" fill="%23ffb6c1" opacity="0.15">🦋</text></svg>'),
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="19" height="19"><text y="0.9em" font-size="16" fill="%23ffc0cb" opacity="0.18">🌙</text></svg>');
+            background-position: 
+                30px 40px, 170px 70px, 90px 110px;
+            background-repeat: repeat;
+            background-size: 
+                300px 300px, 250px 250px, 280px 280px;
+            animation: floatElements2 20s linear infinite reverse;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        @keyframes floatElements2 {
+            0% { transform: translateX(0px) translateY(0px) scale(1); }
+            50% { transform: translateX(-10px) translateY(-15px) scale(1.1); }
+            100% { transform: translateX(0px) translateY(0px) scale(1); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8B0000, #DC143C);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="2"/><circle cx="10" cy="10" r="1"/><circle cx="50" cy="50" r="1"/></g></svg>') repeat;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateX(0) translateY(0); }
+            100% { transform: translateX(-60px) translateY(-60px); }
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            background: linear-gradient(45deg, #FFD700, #FFF8DC, #FFB6C1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-style: italic;
+            opacity: 0.9;
+            font-size: 1.2em;
+        }
+
+        .cart-container {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .cart-btn {
+            background: linear-gradient(135deg, #8B0000, #DC143C);
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+            transition: all 0.3s ease;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .cart-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 0, 0, 0.5);
+        }
+
+        .cart-icon {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        .cart-count {
+            background: #FFD700;
+            color: #8B0000;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .product {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(139, 0, 0, 0.2);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(45deg, #FFB6C1, #FFF0F5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4em;
+            color: #8B0000;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23DC143C" fill-opacity="0.1"><path d="M20 20c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10zm10 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z"/></g></svg>') repeat;
+        }
+
+        .dress-icon {
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-title {
+            font-size: 1.5em;
+            background: linear-gradient(45deg, #8B0000, #DC143C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .product-price {
+            font-size: 1.3em;
+            color: #8B0000;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .product-description {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #8B0000, #DC143C);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #8B0000;
+            border: 2px solid #8B0000;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        .features {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .features h2 {
+            text-align: center;
+            background: linear-gradient(45deg, #8B0000, #DC143C);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .feature h3 {
+            color: #8B0000;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 500px;
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .close {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            color: #8B0000;
+        }
+
+        .close:hover {
+            opacity: 0.7;
+        }
+
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .payment-method {
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .payment-method:hover,
+        .payment-method.selected {
+            border-color: #8B0000;
+            background: #fff5f5;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #8B0000, #DC143C);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 40px;
+            border-radius: 20px 20px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .products {
+                grid-template-columns: 1fr;
+            }
+            
+            .features {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cart-container">
+        <button class="cart-btn" onclick="openCart()">
+            <svg class="cart-icon" viewBox="0 0 24 24">
+                <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+            </svg>
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <h1>Agistha Boutique</h1>
+            <p class="subtitle">Koleksi Fashion Anak & Wanita Modern</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="products">
+            <div class="product">
+                <div class="product-image">
+                    <img src="dress gaul.jpg" alt="Gothic Romance Lace Dress" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Gothic Romance Lace Dress</h3>
+                    <p class="product-price">Rp 650.000</p>
+                    <p class="product-description">Gaun lace burgundy bermotif floral hitam dengan desain off-shoulder dan lengan terompet dramatis. Anggun dan misterius, cocok untuk dinner date, pesta, atau acara semi-formal.</p>
+                    <div class="btn-group">
+                        <button class="btn btn-secondary" onclick="addToCart('Gothic Romance Lace Dress', 650000)">🛒 Keranjang</button>
+                        <button class="btn btn-primary" onclick="buyNow('Gothic Romance Lace Dress', 650000)">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="tas wanita.jpg" alt="Crimson Luxury Handbag" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Crimson Luxury Handbag</h3>
+                    <p class="product-price">Rp 200.000</p>
+                    <p class="product-description">Tas kulit premium merah marun glossy dengan charm bintang emas, tali selempang lepas-pasang, dan kompartemen luas untuk kebutuhan harian.</p>
+                    <div class="btn-group">
+                        <button class="btn btn-secondary" onclick="addToCart('Crimson Luxury Handbag', 300000)">🛒 Keranjang</button>
+                        <button class="btn btn-primary" onclick="buyNow('Crimson Luxury Handbag', 300000)">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="product-image">
+                    <img src="dress anak anak.jpg" alt="Ruby Princess Tulle Gown" style="width: 100%; height: 100%; object-fit: cover; border-radius: 0;">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Ruby Princess Tulle Gown</h3>
+                    <p class="product-price">Rp 450.000</p>
+                    <p class="product-description">Gaun tulle merah ruby dengan siluet A-line klasik, detail bunga 3D di pinggang, dan lapisan tulle bervolume untuk tampilan anggun penuh pesona.</p>
+                    <div class="btn-group">
+                        <button class="btn btn-secondary" onclick="addToCart('Ruby Princess Tulle Gown', 450000)">🛒 Keranjang</button>
+                        <button class="btn btn-primary" onclick="buyNow('Ruby Princess Tulle Gown', 450000)">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Mengapa Memilih Agistha Boutique?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <span class="feature-icon">✨</span>
+                    <h3>Kualitas Premium</h3>
+                    <p>
+Diperkuat dengan jahitan double stitch dan bahan berlapis untuk daya tahan maksimal. Setiap detail dikerjakan dengan standar couture untuk hasil yang sempurna dan tahan lama.</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🎨</span>
+                    <h3>Desain Eksklusif</h3>
+                    <p>
+Kreasi original dari designer berpengalaman dengan limited edition yang memastikan style Anda selalu tampil beda dan tak tertandingi.</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🚚</span>
+                    <h3>Pengiriman Cepat</h3>
+                    <p>Layanan pengiriman yang cepat dan aman ke seluruh Indonesia dengan packaging yang rapi.</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💝</span>
+                    <h3>Layanan Custom</h3>
+                    <p>Tersedia layanan custom untuk menyesuaikan ukuran dan model sesuai keinginan Anda.</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💳</span>
+                    <h3>Pembayaran Mudah</h3>
+                    <p>Berbagai pilihan metode pembayaran yang aman dan terpercaya untuk kemudahan berbelanja.</p>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🔄</span>
+                    <h3>Garansi Kepuasan</h3>
+                    <p>Jaminan 100% puas atau uang kembali jika produk tidak sesuai ekspektasi.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal Pembayaran -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 style="color: #8B0000; margin-bottom: 20px;">Metode Pembayaran</h2>
+            <div id="orderSummary"></div>
+            <div class="payment-methods">
+                <div class="payment-method" onclick="selectPayment('transfer')">
+                    <div>🏦</div>
+                    <div>Transfer Bank</div>
+                </div>
+                <div class="payment-method" onclick="selectPayment('ewallet')">
+                    <div>📱</div>
+                    <div>E-Wallet</div>
+                </div>
+                <div class="payment-method" onclick="selectPayment('cod')">
+                    <div>💵</div>
+                    <div>COD</div>
+                </div>
+                <div class="payment-method" onclick="selectPayment('credit')">
+                    <div>💳</div>
+                    <div>Kartu Kredit</div>
+                </div>
+            </div>
+            <button id="confirmPayment" class="btn btn-primary" style="width: 100%; margin-top: 20px;" onclick="processPayment()">
+                Konfirmasi Pembayaran
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal Keranjang -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCartModal()">&times;</span>
+            <h2 style="color: #8B0000; margin-bottom: 20px;">Keranjang Belanja</h2>
+            <div id="cartItems"></div>
+            <div id="cartTotal" style="text-align: center; font-size: 1.5em; color: #8B0000; margin: 20px 0;"></div>
+            <button class="btn btn-primary" style="width: 100%;" onclick="checkoutCart()">
+                Checkout Keranjang
+            </button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>Agistha Boutique</h3>
+            <p>Alamat: Jl. Stawberry No. 39, Balikpapan</p>
+            <p>Telepon: (021) 1234-5678 | Email: agisthaboutique@gmail.com</p>
+            <p style="margin-top: 20px;">&copy; 2025 Agistha Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        let cart = [];
+        let selectedPaymentMethod = '';
+        let currentOrder = null;
+
+        function addToCart(name, price) {
+            const existingItem = cart.find(item => item.name === name);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            updateCartCount();
+            
+            // Show confirmation
+            alert(`${name} ditambahkan ke keranjang!`);
+        }
+
+        function updateCartCount() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            document.getElementById('cartCount').textContent = totalItems;
+        }
+
+        function openCart() {
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p style="text-align: center; color: #666;">Keranjang kosong</p>';
+                cartTotal.innerHTML = '';
+            } else {
+                let itemsHTML = '';
+                let total = 0;
+                
+                cart.forEach((item, index) => {
+                    total += item.price * item.quantity;
+                    itemsHTML += `
+                        <div style="border-bottom: 1px solid #eee; padding: 15px 0; display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <h4 style="color: #8B0000;">${item.name}</h4>
+                                <p>Rp ${item.price.toLocaleString('id-ID')} x ${item.quantity}</p>
+                            </div>
+                            <button onclick="removeFromCart(${index})" style="background: #dc3545; color: white; border: none; border-radius: 50%; width: 30px; height: 30px; cursor: pointer;">×</button>
+                        </div>
+                    `;
+                });
+                
+                cartItems.innerHTML = itemsHTML;
+                cartTotal.innerHTML = `Total: Rp ${total.toLocaleString('id-ID')}`;
+            }
+            
+            document.getElementById('cartModal').style.display = 'block';
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartCount();
+            openCart(); // Refresh cart display
+        }
+
+        function closeCartModal() {
+            document.getElementById('cartModal').style.display = 'none';
+        }
+
+        function checkoutCart() {
+            if (cart.length === 0) {
+                alert('Keranjang kosong!');
+                return;
+            }
+            
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const itemsList = cart.map(item => `${item.name} (${item.quantity}x)`).join(', ');
+            
+            currentOrder = {
+                items: itemsList,
+                total: total,
+                type: 'cart'
+            };
+            
+            closeCartModal();
+            openPaymentModal();
+        }
+
+        function buyNow(name, price) {
+            currentOrder = {
+                items: name,
+                total: price,
+                type: 'single'
+            };
+            openPaymentModal();
+        }
+
+        function openPaymentModal() {
+            const orderSummary = document.getElementById('orderSummary');
+            orderSummary.innerHTML = `
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 10px; margin-bottom: 20px;">
+                    <h4>Ringkasan Pesanan:</h4>
+                    <p><strong>Item:</strong> ${currentOrder.items}</p>
+                    <p><strong>Total:</strong> Rp ${currentOrder.total.toLocaleString('id-ID')}</p>
+                </div>
+            `;
+            document.getElementById('paymentModal').style.display = 'block';
+        }
+
+        function selectPayment(method) {
+            // Remove previous selection
+            document.querySelectorAll('.payment-method').forEach(el => {
+                el.classList.remove('selected');
+            });
+            
+            // Add selection to clicked method
+            event.target.closest('.payment-method').classList.add('selected');
+            selectedPaymentMethod = method;
+        }
+
+        function processPayment() {
+            if (!selectedPaymentMethod) {
+                alert('Silakan pilih metode pembayaran!');
+                return;
+            }
+
+            const paymentMethods = {
+                'transfer': 'Transfer Bank',
+                'ewallet': 'E-Wallet',
+                'cod': 'Cash on Delivery',
+                'credit': 'Kartu Kredit'
+            };
+
+            alert(`Pembayaran berhasil diproses!\n\nMetode: ${paymentMethods[selectedPaymentMethod]}\nTotal: Rp ${currentOrder.total.toLocaleString('id-ID')}\n\nTerima kasih telah berbelanja di Agistha Boutique! 💖`);
+            
+            // Clear cart if it was a cart checkout
+            if (currentOrder.type === 'cart') {
+                cart = [];
+                updateCartCount();
+            }
+            
+            closeModal();
+        }
+
+        function closeModal() {
+            document.getElementById('paymentModal').style.display = 'none';
+            selectedPaymentMethod = '';
+            currentOrder = null;
+            
+            // Reset payment method selection
+            document.querySelectorAll('.payment-method').forEach(el => {
+                el.classList.remove('selected');
+            });
+        }
+
+        // Close modals when clicking outside
+        window.onclick = function(event) {
+            const paymentModal = document.getElementById('paymentModal');
+            const cartModal = document.getElementById('cartModal');
+            
+            if (event.target === paymentModal) {
+                closeModal();
+            }
+            if (event.target === cartModal) {
+                closeCartModal();
+            }
+        }
+    </script>
+</body>
+</html>
